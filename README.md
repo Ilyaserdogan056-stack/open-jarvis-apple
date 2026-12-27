@@ -2,6 +2,8 @@
 
 Assistant vocal en français, comme Siri, pour :
 
+🌐 Site : https://open-jarvis-apple.pages.dev/
+
 - 📱 iPhone
 - 📱 iPad
 - ⌚ Apple Watch
