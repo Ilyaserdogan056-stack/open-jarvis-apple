@@ -7,6 +7,8 @@ Assistant vocal en français, comme Siri, pour :
 - ⌚ Apple Watch
 - 📺 Apple TV
 
+Compatible à partir de : iPhone XR, XS et XS Max (iOS 17), et iPhone SE 2e génération. Ton iPhone plus récent marche aussi.
+
 ## Ce qu'il fait
 
 - 🎤 Gros bouton micro, parler en français
@@ -23,6 +25,7 @@ Assistant vocal en français, comme Siri, pour :
 - Pour installer sur iPhone, iPad, Apple Watch ou Apple TV, il faut un Mac avec Xcode.
 - Avec un compte Apple gratuit, l'application installée par Xcode reste environ 7 jours, puis il faut la réinstaller.
 - Jarvis écoute seulement quand l'application est ouverte. Il ne remplace pas Siri partout.
+- Via Siri, Jarvis répond sans s'ouvrir : « Dis Siri, demande à Jarvis quelle heure est-il ».
 
 ## Ouvrir le projet
 
