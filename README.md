@@ -11,7 +11,8 @@ Compatible à partir de : iPhone XR, XS et XS Max (iOS 17), et iPhone SE 2e gén
 
 ## Ce qu'il fait
 
-- 🎤 Gros bouton micro, parler en français
+- 🎤 Dans l'application : gros bouton micro, parler en français, ou écrire sa question
+- 🗣️ Hors de l'application : demander via Siri, Jarvis répond sans s'ouvrir
 - 🔊 Jarvis répond avec la voix
 - 🕐 Heure et date
 - 😂 Blagues
