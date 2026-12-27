@@ -1,0 +1,33 @@
+name: OpenJarvisApple
+options:
+  bundleIdPrefix: com.openjarvis
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+    tvOS: "17.0"
+targets:
+  OpenJarvis:
+    type: application
+    platform: iOS
+    sources: [Apps/iPhone-iPad, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.openjarvis.iphone
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Jarvis écoute ta voix pour répondre."
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "Jarvis comprend ce que tu dis."
+  OpenJarvisWatch:
+    type: application
+    platform: watchOS
+    sources: [Apps/AppleWatch, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.openjarvis.watch
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Jarvis écoute ta voix pour répondre."
+  OpenJarvisTV:
+    type: application
+    platform: tvOS
+    sources: [Apps/AppleTV, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.openjarvis.tv
